@@ -20,13 +20,3 @@
 | Output data | Identifies the result produced, such as a mask or calculated area. | Data Transformation — output role |
 | Parameter | Records a setting affecting a calculation, such as which mask pixel values are counted. | Data Transformation — parameter role |
 | Measurement unit | Makes values interpretable and comparable, such as area in square image pixels or distance in pixels. | Quantity — unit component |
-
-Pattern connections are proposed uses. A dash means no direct pattern is selected. The algorithm, input, output and parameter entries belong to the same Data Transformation pattern; they are not separate patterns.
-
-Similarity rules, minimum counts and measurement methods still need to be defined. Annotation coverage and available examples must be checked before treating a question as answerable.
-
-## Pattern references
-
-- [Explicit Typing](https://github.com/kastle-lab/modular-ontology-design-library/blob/master/modl/explicit-typing/explicit-typing-pattern.pdf)
-- [Quantity](https://github.com/kastle-lab/modular-ontology-design-library/blob/master/modl/quantity/quantity-pattern.pdf)
-- [Data Transformation](https://github.com/kastle-lab/modular-ontology-design-library/blob/master/modl/data-transformation/data-transformation-pattern.pdf)
