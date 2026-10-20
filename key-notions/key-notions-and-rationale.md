@@ -1,22 +1,37 @@
 ## Key notions and rationale
 
-| Key notion | Rationale | Connected pattern |
-| --- | --- | --- |
-| Retinal image | The photograph that findings, grades and measurements refer to. | — |
-| Lesion region | The affected area within an image whose size, shape or location is examined. | — |
-| Finding type | Distinguishes findings such as hemorrhage and hard exudate, including any broader categories we define. | Explicit Typing |
-| Annotation | Supplies recorded labels or pixel markings supporting an assessment of an image or region. | — |
-| Finding assessment | Records whether a specified finding is present, absent or unknown in an image. | — |
-| Disease grade | Allows images to be compared using their recorded severity category and grading scheme. | — |
-| Measurement | Describes area, shape, color, brightness, contrast, sharpness, distance or a calculated group statistic using a stated method. | Quantity |
-| Comparison rule | Defines group selection, exclusions, minimum example counts and the allowed differences for terms such as similar. | — |
-| Dataset split | Distinguishes development and evaluation examples when checking coverage. | — |
-| Comparison group | Collects images meeting stated conditions so their counts, finding rates or attributes can be compared. | — |
-| Annotation coverage | States what was assessed so missing information is not automatically treated as absence. | — |
-| Landmark location | Provides a matching image coordinate, such as the fovea location, for position and distance comparisons. | — |
-| Processing step | Connects a particular calculation to the data, method, settings and result involved. | Data Transformation |
-| Algorithm | Identifies the method executed by a processing step, such as counting marked pixels. | Data Transformation — algorithm component |
-| Input data | Identifies the photograph, mask or other data consumed by a processing step. | Data Transformation — input role |
-| Output data | Identifies the result produced, such as a mask or calculated area. | Data Transformation — output role |
-| Parameter | Records a setting affecting a calculation, such as which mask pixel values are counted. | Data Transformation — parameter role |
-| Measurement unit | Makes values interpretable and comparable, such as area in square image pixels or distance in pixels. | Quantity — unit component |
+- **Retinal image:** The photograph we examine and compare.
+
+- **Lesion region:** The affected area we use to measure size, shape or location.
+
+- **Finding type:** Separates findings such as hemorrhage and hard exudate. Pattern: Explicit Typing.
+
+- **Annotation:** The label or marking that supports what we say is in an image.
+
+- **Finding assessment:** Records whether a finding is present, absent or unknown in a particular image.
+
+- **Disease grade:** Lets us compare images with the same recorded severity category, using the same grading scheme.
+
+- **Measurement:** Gives a value for a property such as area, roundness, brightness or distance. It can also record counts and rates for image groups. Pattern: Quantity.
+
+- **Comparison rule:** States which images we can compare, how many examples we need and what counts as similar.
+
+- **Dataset split:** Shows which images are used for development and which are used for evaluation.
+
+- **Comparison group:** Brings together images that meet the same conditions, such as hemorrhage being present.
+
+- **Annotation coverage:** Tells us what was checked, so we do not mistake missing information for absence.
+
+- **Landmark location:** Gives a reference point, such as the fovea coordinate, for comparing lesion positions.
+
+- **Processing step:** Records how a calculation was carried out and connects it to the data and settings used. Pattern: Data Transformation.
+
+- **Algorithm:** The method used in a processing step, such as counting marked pixels. Part of Data Transformation.
+
+- **Input data:** The image, mask or other data used by a processing step. Input role in Data Transformation.
+
+- **Output data:** The result of a processing step, such as a mask or area value. Output role in Data Transformation.
+
+- **Parameter:** A setting used by the algorithm, such as which mask pixel values to count. Parameter role in Data Transformation.
+
+- **Measurement unit:** Explains what a number means, such as square image pixels for area or pixels for distance. Unit component in Quantity.
