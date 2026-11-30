@@ -1,0 +1,622 @@
+@prefix : <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix untitled-ontology-5: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#> .
+@base <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5/> .
+
+<http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#annotates
+untitled-ontology-5:annotates rdf:type owl:ObjectProperty ;
+                              rdfs:domain untitled-ontology-5:Annotation ;
+                              rdfs:range untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#assessesImage
+untitled-ontology-5:assessesImage rdf:type owl:ObjectProperty ;
+                                  rdfs:domain untitled-ontology-5:FindingAssessment ;
+                                  rdfs:range untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#assignedTo
+untitled-ontology-5:assignedTo rdf:type owl:ObjectProperty ;
+                               rdfs:domain untitled-ontology-5:RetinalImage ;
+                               rdfs:range untitled-ontology-5:DatasetSplit .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#coversFindingType
+untitled-ontology-5:coversFindingType rdf:type owl:ObjectProperty ;
+                                      rdfs:domain untitled-ontology-5:AnnotationCoverage ;
+                                      rdfs:range untitled-ontology-5:FindingType .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#definedBy
+untitled-ontology-5:definedBy rdf:type owl:ObjectProperty ;
+                              rdfs:domain untitled-ontology-5:ComparisonGroup ;
+                              rdfs:range untitled-ontology-5:ComparisonRule .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#determinedBy
+untitled-ontology-5:determinedBy rdf:type owl:ObjectProperty ;
+                                 rdfs:domain untitled-ontology-5:FindingAssessment ;
+                                 rdfs:range untitled-ontology-5:ComparisonRule .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#forFindingType
+untitled-ontology-5:forFindingType rdf:type owl:ObjectProperty ;
+                                   rdfs:domain untitled-ontology-5:FindingAssessment ;
+                                   rdfs:range untitled-ontology-5:FindingType .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasCondition
+untitled-ontology-5:hasCondition rdf:type owl:ObjectProperty ;
+                                 rdfs:domain untitled-ontology-5:ComparisonRule ;
+                                 rdfs:range untitled-ontology-5:SelectionCondition .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasCoverage
+untitled-ontology-5:hasCoverage rdf:type owl:ObjectProperty ;
+                                rdfs:domain untitled-ontology-5:Annotation ;
+                                rdfs:range untitled-ontology-5:AnnotationCoverage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasLandmarkLocation
+untitled-ontology-5:hasLandmarkLocation rdf:type owl:ObjectProperty ;
+                                        rdfs:domain untitled-ontology-5:RetinalImage ;
+                                        rdfs:range untitled-ontology-5:LandmarkLocation .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasMeasurement
+untitled-ontology-5:hasMeasurement rdf:type owl:ObjectProperty ;
+                                   rdfs:domain [ rdf:type owl:Class ;
+                                                 owl:unionOf ( untitled-ontology-5:ComparisonGroup
+                                                               untitled-ontology-5:LesionRegion
+                                                               untitled-ontology-5:RetinalImage
+                                                             )
+                                               ] ;
+                                   rdfs:range untitled-ontology-5:Measurement .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasMember
+untitled-ontology-5:hasMember rdf:type owl:ObjectProperty ;
+                              rdfs:domain untitled-ontology-5:ComparisonGroup ;
+                              rdfs:range untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasQuantityKind
+untitled-ontology-5:hasQuantityKind rdf:type owl:ObjectProperty ;
+                                    rdfs:domain untitled-ontology-5:Measurement ;
+                                    rdfs:range untitled-ontology-5:QuantityKind .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasRecordedGrade
+untitled-ontology-5:hasRecordedGrade rdf:type owl:ObjectProperty ;
+                                     rdfs:domain untitled-ontology-5:RetinalImage ;
+                                     rdfs:range untitled-ontology-5:DiseaseGrade .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasStatus
+untitled-ontology-5:hasStatus rdf:type owl:ObjectProperty ;
+                              rdfs:domain untitled-ontology-5:FindingAssessment ;
+                              rdfs:range untitled-ontology-5:PresenceStatus .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasType
+untitled-ontology-5:hasType rdf:type owl:ObjectProperty ;
+                            rdfs:domain untitled-ontology-5:LesionRegion ;
+                            rdfs:range untitled-ontology-5:FindingType .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasUnit
+untitled-ontology-5:hasUnit rdf:type owl:ObjectProperty ;
+                            rdfs:domain untitled-ontology-5:Measurement ;
+                            rdfs:range untitled-ontology-5:MeasurementUnit .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inCoordinateFrame
+untitled-ontology-5:inCoordinateFrame rdf:type owl:ObjectProperty ;
+                                      rdfs:domain untitled-ontology-5:LandmarkLocation ;
+                                      rdfs:range untitled-ontology-5:CoordinateFrame .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inGradingScheme
+untitled-ontology-5:inGradingScheme rdf:type owl:ObjectProperty ;
+                                    rdfs:domain untitled-ontology-5:DiseaseGrade ;
+                                    rdfs:range untitled-ontology-5:GradingScheme .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#marks
+untitled-ontology-5:marks rdf:type owl:ObjectProperty ;
+                          rdfs:domain untitled-ontology-5:Annotation ;
+                          rdfs:range untitled-ontology-5:LesionRegion .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#produces
+untitled-ontology-5:produces rdf:type owl:ObjectProperty ;
+                             rdfs:domain untitled-ontology-5:ProcessingStep ;
+                             rdfs:range untitled-ontology-5:Measurement .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#producesOutput
+untitled-ontology-5:producesOutput rdf:type owl:ObjectProperty ;
+                                   rdfs:domain untitled-ontology-5:ProcessingStep ;
+                                   rdfs:range untitled-ontology-5:OutputData .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#regionOf
+untitled-ontology-5:regionOf rdf:type owl:ObjectProperty ;
+                             rdfs:domain untitled-ontology-5:LesionRegion ;
+                             rdfs:range untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#relativeToLandmark
+untitled-ontology-5:relativeToLandmark rdf:type owl:ObjectProperty ;
+                                       rdfs:domain untitled-ontology-5:Measurement ;
+                                       rdfs:range untitled-ontology-5:LandmarkLocation .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#representedIn
+untitled-ontology-5:representedIn rdf:type owl:ObjectProperty ;
+                                  rdfs:domain untitled-ontology-5:Measurement ;
+                                  rdfs:range untitled-ontology-5:OutputData .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#specifiesRequiredSplit
+untitled-ontology-5:specifiesRequiredSplit rdf:type owl:ObjectProperty ;
+                                           rdfs:domain untitled-ontology-5:ComparisonRule ;
+                                           rdfs:range untitled-ontology-5:DatasetSplit .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#supports
+untitled-ontology-5:supports rdf:type owl:ObjectProperty ;
+                             rdfs:domain untitled-ontology-5:Annotation ;
+                             rdfs:range untitled-ontology-5:FindingAssessment .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesAlgorithm
+untitled-ontology-5:usesAlgorithm rdf:type owl:ObjectProperty ;
+                                  rdfs:domain untitled-ontology-5:ProcessingStep ;
+                                  rdfs:range untitled-ontology-5:Algorithm .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesCoordinateFrame
+untitled-ontology-5:usesCoordinateFrame rdf:type owl:ObjectProperty ;
+                                        rdfs:domain untitled-ontology-5:RetinalImage ;
+                                        rdfs:range untitled-ontology-5:CoordinateFrame .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesInput
+untitled-ontology-5:usesInput rdf:type owl:ObjectProperty ;
+                              rdfs:domain untitled-ontology-5:ProcessingStep ;
+                              rdfs:range untitled-ontology-5:InputData .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesParameter
+untitled-ontology-5:usesParameter rdf:type owl:ObjectProperty ;
+                                  rdfs:domain untitled-ontology-5:ProcessingStep ;
+                                  rdfs:range untitled-ontology-5:Parameter .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasNumericValue
+untitled-ontology-5:hasNumericValue rdf:type owl:DatatypeProperty ;
+                                    rdfs:domain untitled-ontology-5:Measurement ;
+                                    rdfs:range xsd:decimal .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Algorithm
+untitled-ontology-5:Algorithm rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Annotation
+untitled-ontology-5:Annotation rdf:type owl:Class ;
+                               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                 owl:onProperty untitled-ontology-5:annotates ;
+                                                 owl:someValuesFrom untitled-ontology-5:RetinalImage
+                                               ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#AnnotationCoverage
+untitled-ontology-5:AnnotationCoverage rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonGroup
+untitled-ontology-5:ComparisonGroup rdf:type owl:Class ;
+                                    rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                      owl:onProperty untitled-ontology-5:definedBy ;
+                                                      owl:someValuesFrom untitled-ontology-5:ComparisonRule
+                                                    ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule
+untitled-ontology-5:ComparisonRule rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#CoordinateFrame
+untitled-ontology-5:CoordinateFrame rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DatasetSplit
+untitled-ontology-5:DatasetSplit rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DiseaseGrade
+untitled-ontology-5:DiseaseGrade rdf:type owl:Class ;
+                                 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                   owl:onProperty untitled-ontology-5:inGradingScheme ;
+                                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                   owl:onClass untitled-ontology-5:GradingScheme
+                                                 ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment
+untitled-ontology-5:FindingAssessment rdf:type owl:Class ;
+                                      rdfs:subClassOf [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                               owl:onProperty untitled-ontology-5:assessesImage ;
+                                                                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                               owl:onClass untitled-ontology-5:RetinalImage
+                                                                             ]
+                                                                             [ rdf:type owl:Restriction ;
+                                                                               owl:onProperty untitled-ontology-5:forFindingType ;
+                                                                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                               owl:onClass untitled-ontology-5:FindingType
+                                                                             ]
+                                                                             [ rdf:type owl:Restriction ;
+                                                                               owl:onProperty untitled-ontology-5:hasStatus ;
+                                                                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                               owl:onClass untitled-ontology-5:PresenceStatus
+                                                                             ]
+                                                                           ) ;
+                                                        rdf:type owl:Class
+                                                      ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType
+untitled-ontology-5:FindingType rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#GradingScheme
+untitled-ontology-5:GradingScheme rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#InputData
+untitled-ontology-5:InputData rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LandmarkLocation
+untitled-ontology-5:LandmarkLocation rdf:type owl:Class ;
+                                     rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                       owl:onProperty untitled-ontology-5:inCoordinateFrame ;
+                                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                       owl:onClass untitled-ontology-5:CoordinateFrame
+                                                     ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LesionRegion
+untitled-ontology-5:LesionRegion rdf:type owl:Class ;
+                                 rdfs:subClassOf [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty untitled-ontology-5:hasType ;
+                                                                          owl:someValuesFrom untitled-ontology-5:FindingType
+                                                                        ]
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty untitled-ontology-5:regionOf ;
+                                                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                          owl:onClass untitled-ontology-5:RetinalImage
+                                                                        ]
+                                                                      ) ;
+                                                   rdf:type owl:Class
+                                                 ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement
+untitled-ontology-5:Measurement rdf:type owl:Class ;
+                                rdfs:subClassOf [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                         owl:onProperty untitled-ontology-5:hasQuantityKind ;
+                                                                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                         owl:onClass untitled-ontology-5:QuantityKind
+                                                                       ]
+                                                                       [ rdf:type owl:Restriction ;
+                                                                         owl:onProperty untitled-ontology-5:hasUnit ;
+                                                                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                         owl:onClass untitled-ontology-5:MeasurementUnit
+                                                                       ]
+                                                                       [ rdf:type owl:Restriction ;
+                                                                         owl:onProperty untitled-ontology-5:hasNumericValue ;
+                                                                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                         owl:onDataRange xsd:decimal
+                                                                       ]
+                                                                     ) ;
+                                                  rdf:type owl:Class
+                                                ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#MeasurementUnit
+untitled-ontology-5:MeasurementUnit rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#OutputData
+untitled-ontology-5:OutputData rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Parameter
+untitled-ontology-5:Parameter rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus
+untitled-ontology-5:PresenceStatus rdf:type owl:Class ;
+                                   owl:equivalentClass [ rdf:type owl:Class ;
+                                                         owl:oneOf ( untitled-ontology-5:Absent
+                                                                     untitled-ontology-5:Present
+                                                                     untitled-ontology-5:Unknown
+                                                                   )
+                                                       ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep
+untitled-ontology-5:ProcessingStep rdf:type owl:Class ;
+                                   rdfs:subClassOf [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                            owl:onProperty untitled-ontology-5:producesOutput ;
+                                                                            owl:someValuesFrom untitled-ontology-5:OutputData
+                                                                          ]
+                                                                          [ rdf:type owl:Restriction ;
+                                                                            owl:onProperty untitled-ontology-5:usesAlgorithm ;
+                                                                            owl:someValuesFrom untitled-ontology-5:Algorithm
+                                                                          ]
+                                                                          [ rdf:type owl:Restriction ;
+                                                                            owl:onProperty untitled-ontology-5:usesInput ;
+                                                                            owl:someValuesFrom untitled-ontology-5:InputData
+                                                                          ]
+                                                                        ) ;
+                                                     rdf:type owl:Class
+                                                   ] .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind
+untitled-ontology-5:QuantityKind rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage
+untitled-ontology-5:RetinalImage rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SelectionCondition
+untitled-ontology-5:SelectionCondition rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Absent
+untitled-ontology-5:Absent rdf:type owl:NamedIndividual ,
+                                    untitled-ontology-5:PresenceStatus .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentAbsent
+untitled-ontology-5:Demo_AssessmentAbsent rdf:type owl:NamedIndividual ,
+                                                   untitled-ontology-5:FindingAssessment ;
+                                          untitled-ontology-5:hasStatus untitled-ontology-5:Absent .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentPresent
+untitled-ontology-5:Demo_AssessmentPresent rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentUnknown
+untitled-ontology-5:Demo_AssessmentUnknown rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Unknown .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentUnspecified
+untitled-ontology-5:Demo_AssessmentUnspecified rdf:type owl:NamedIndividual ,
+                                                        untitled-ontology-5:FindingAssessment .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Haemorrhage
+untitled-ontology-5:Haemorrhage rdf:type owl:NamedIndividual ,
+                                         untitled-ontology-5:FindingType .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudate
+untitled-ontology-5:HardExudate rdf:type owl:NamedIndividual ,
+                                         untitled-ontology-5:FindingType .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Microaneurysm
+untitled-ontology-5:Microaneurysm rdf:type owl:NamedIndividual ,
+                                           untitled-ontology-5:FindingType .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present
+untitled-ontology-5:Present rdf:type owl:NamedIndividual ,
+                                     untitled-ontology-5:PresenceStatus .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SoftExudate
+untitled-ontology-5:SoftExudate rdf:type owl:NamedIndividual ,
+                                         untitled-ontology-5:FindingType .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown
+untitled-ontology-5:Unknown rdf:type owl:NamedIndividual ,
+                                     untitled-ontology-5:PresenceStatus .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01
+untitled-ontology-5:iDRiD_01 rdf:type owl:NamedIndividual ,
+                                      untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_EX_Assessment
+untitled-ontology-5:iDRiD_01_EX_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_01 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:HardExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_HE_Assessment
+untitled-ontology-5:iDRiD_01_HE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_01 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Haemorrhage ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_MA_Assessment
+untitled-ontology-5:iDRiD_01_MA_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_01 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Microaneurysm ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_SE_Assessment
+untitled-ontology-5:iDRiD_01_SE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_01 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:SoftExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Unknown .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02
+untitled-ontology-5:iDRiD_02 rdf:type owl:NamedIndividual ,
+                                      untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_EX_Assessment
+untitled-ontology-5:iDRiD_02_EX_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_02 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:HardExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_HE_Assessment
+untitled-ontology-5:iDRiD_02_HE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_02 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Haemorrhage ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_MA_Assessment
+untitled-ontology-5:iDRiD_02_MA_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_02 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Microaneurysm ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_SE_Assessment
+untitled-ontology-5:iDRiD_02_SE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_02 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:SoftExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Unknown .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03
+untitled-ontology-5:iDRiD_03 rdf:type owl:NamedIndividual ,
+                                      untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_EX_Assessment
+untitled-ontology-5:iDRiD_03_EX_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_03 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:HardExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_HE_Assessment
+untitled-ontology-5:iDRiD_03_HE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_03 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Haemorrhage ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_MA_Assessment
+untitled-ontology-5:iDRiD_03_MA_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_03 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Microaneurysm ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_SE_Assessment
+untitled-ontology-5:iDRiD_03_SE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_03 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:SoftExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04
+untitled-ontology-5:iDRiD_04 rdf:type owl:NamedIndividual ,
+                                      untitled-ontology-5:RetinalImage .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_EX_Assessment
+untitled-ontology-5:iDRiD_04_EX_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_04 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:HardExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_HE_Assessment
+untitled-ontology-5:iDRiD_04_HE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_04 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Haemorrhage ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_MA_Assessment
+untitled-ontology-5:iDRiD_04_MA_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_04 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:Microaneurysm ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Present .
+
+
+###  http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_SE_Assessment
+untitled-ontology-5:iDRiD_04_SE_Assessment rdf:type owl:NamedIndividual ,
+                                                    untitled-ontology-5:FindingAssessment ;
+                                           untitled-ontology-5:assessesImage untitled-ontology-5:iDRiD_04 ;
+                                           untitled-ontology-5:forFindingType untitled-ontology-5:SoftExudate ;
+                                           untitled-ontology-5:hasStatus untitled-ontology-5:Unknown .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( untitled-ontology-5:Absent
+                        untitled-ontology-5:Present
+                        untitled-ontology-5:Unknown
+                      )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

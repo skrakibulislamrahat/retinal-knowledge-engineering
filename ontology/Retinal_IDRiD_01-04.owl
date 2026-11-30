@@ -1,0 +1,931 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5/"
+     xml:base="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-5="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#annotates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#annotates">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Annotation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#assessesImage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#assessesImage">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#assignedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#assignedTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DatasetSplit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#coversFindingType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#coversFindingType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#AnnotationCoverage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#definedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#definedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonGroup"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#determinedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#determinedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#forFindingType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#forFindingType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasCondition -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasCondition">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SelectionCondition"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasCoverage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasCoverage">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Annotation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#AnnotationCoverage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasLandmarkLocation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasLandmarkLocation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LandmarkLocation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasMeasurement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasMeasurement">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonGroup"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LesionRegion"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasMember -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasMember">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonGroup"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasQuantityKind -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasQuantityKind">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasRecordedGrade -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasRecordedGrade">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DiseaseGrade"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasStatus -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasStatus">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LesionRegion"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasUnit -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasUnit">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#MeasurementUnit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inCoordinateFrame -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inCoordinateFrame">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LandmarkLocation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#CoordinateFrame"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inGradingScheme -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inGradingScheme">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DiseaseGrade"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#GradingScheme"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#marks -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#marks">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Annotation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LesionRegion"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#produces -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#produces">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#producesOutput -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#producesOutput">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#OutputData"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#regionOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#regionOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LesionRegion"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#relativeToLandmark -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#relativeToLandmark">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LandmarkLocation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#representedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#representedIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#OutputData"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#specifiesRequiredSplit -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#specifiesRequiredSplit">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DatasetSplit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#supports -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#supports">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Annotation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesAlgorithm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesAlgorithm">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Algorithm"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesCoordinateFrame -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesCoordinateFrame">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#CoordinateFrame"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesInput -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesInput">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#InputData"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesParameter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesParameter">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Parameter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasNumericValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasNumericValue">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Algorithm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Algorithm"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Annotation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Annotation">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#annotates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#AnnotationCoverage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#AnnotationCoverage"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonGroup -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonGroup">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#definedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ComparisonRule"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#CoordinateFrame -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#CoordinateFrame"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DatasetSplit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DatasetSplit"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DiseaseGrade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#DiseaseGrade">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inGradingScheme"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#GradingScheme"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#assessesImage"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#forFindingType"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasStatus"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#GradingScheme -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#GradingScheme"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#InputData -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#InputData"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LandmarkLocation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LandmarkLocation">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#inCoordinateFrame"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#CoordinateFrame"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LesionRegion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#LesionRegion">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#regionOf"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasQuantityKind"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasUnit"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#MeasurementUnit"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#hasNumericValue"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#MeasurementUnit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#MeasurementUnit"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#OutputData -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#OutputData"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Parameter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Parameter"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Absent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#ProcessingStep">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#producesOutput"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#OutputData"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesAlgorithm"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Algorithm"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#usesInput"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#InputData"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SelectionCondition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SelectionCondition"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Absent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Absent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentAbsent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentAbsent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Absent"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentPresent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentPresent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentUnknown -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentUnknown">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentUnspecified -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Demo_AssessmentUnspecified">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Haemorrhage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Haemorrhage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Microaneurysm -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Microaneurysm">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SoftExudate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SoftExudate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#PresenceStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_EX_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_EX_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_HE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_HE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Haemorrhage"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_MA_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_MA_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Microaneurysm"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_SE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_SE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SoftExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_EX_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_EX_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_HE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_HE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Haemorrhage"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_MA_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_MA_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Microaneurysm"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_SE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_SE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SoftExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_EX_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_EX_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_HE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_HE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Haemorrhage"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_MA_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_MA_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Microaneurysm"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_SE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_SE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SoftExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_EX_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_EX_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_HE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_HE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Haemorrhage"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_MA_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_MA_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Microaneurysm"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_SE_Assessment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_SE_Assessment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#FindingAssessment"/>
+        <untitled-ontology-5:assessesImage rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04"/>
+        <untitled-ontology-5:forFindingType rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SoftExudate"/>
+        <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Absent"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Present"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
