@@ -702,6 +702,9 @@
     <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01">
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_EX_Coverage"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_Field_Area"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_EX_Area"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
     </owl:NamedIndividual>
     
@@ -754,6 +757,9 @@
     <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02">
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_EX_Coverage"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_Field_Area"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_EX_Area"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
     </owl:NamedIndividual>
     
@@ -806,6 +812,9 @@
     <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03">
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_EX_Coverage"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_Field_Area"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_EX_Area"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
     </owl:NamedIndividual>
     
@@ -858,6 +867,9 @@
     <!-- http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04">
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_EX_Coverage"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_Field_Area"/>
+        <untitled-ontology-5:hasMeasurement rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_EX_Area"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalImage"/>
     </owl:NamedIndividual>
     
@@ -905,6 +917,128 @@
         <untitled-ontology-5:hasStatus rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Unknown"/>
     </owl:NamedIndividual>
     
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateMaskArea">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind"/>
+        <rdfs:comment>Number of marked pixels in the hard-exudate ground-truth mask.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalFieldAreaEstimate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind"/>
+        <rdfs:comment>Estimated visible retinal field in the original photograph. Use the largest 8-connected component with red-channel value above 20 and fill enclosed holes.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateCoverage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#QuantityKind"/>
+        <rdfs:comment>100 times the hard-exudate mask area inside the estimated retinal field divided by that field area.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#MeasurementUnit"/>
+        <rdfs:comment>Area in native-resolution image pixels.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Percent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#MeasurementUnit"/>
+        <rdfs:comment>Percentage on a scale from 0 to 100.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_EX_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateMaskArea"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">113286.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_01_EX.tif.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_Field_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalFieldAreaEstimate"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8472370.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_01.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_01_EX_Coverage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateCoverage"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Percent"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.337123</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_01_EX.tif and IDRiD_01.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_EX_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateMaskArea"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">135394.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_02_EX.tif.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_Field_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalFieldAreaEstimate"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8436327.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_02.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_02_EX_Coverage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateCoverage"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Percent"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.604893</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_02_EX.tif and IDRiD_02.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_EX_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateMaskArea"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">301586.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_03_EX.tif.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_Field_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalFieldAreaEstimate"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8444496.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_03.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_03_EX_Coverage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateCoverage"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Percent"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.571391</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_03_EX.tif and IDRiD_03.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_EX_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateMaskArea"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5557.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_04_EX.tif.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_Field_Area">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#RetinalFieldAreaEstimate"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#SquarePixel"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9705716.0</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_04.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#iDRiD_04_EX_Coverage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Measurement"/>
+        <untitled-ontology-5:hasQuantityKind rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#HardExudateCoverage"/>
+        <untitled-ontology-5:hasUnit rdf:resource="http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#Percent"/>
+        <untitled-ontology-5:hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.057255</untitled-ontology-5:hasNumericValue>
+        <rdfs:comment>IDRiD training data: IDRiD_04_EX.tif and IDRiD_04.jpg.</rdfs:comment>
+    </owl:NamedIndividual>
 
 
     <!-- 
