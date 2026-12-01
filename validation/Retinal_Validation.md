@@ -25,6 +25,8 @@ The query puts each image in a group using its two recorded statuses. An unknown
 
 **Example.** Image 01 has a Present assessment for each finding, so its group is **both**.
 
+**Query result**
+
 | Image | Haemorrhage | Hard exudate | Group |
 | --- | --- | --- | --- |
 | 01 | Present | Present | both |
@@ -62,6 +64,8 @@ The query checks each unordered pair of findings once. It counts images with bot
 **Answer.** Microaneurysm–haemorrhage, microaneurysm–hard exudate and haemorrhage–hard exudate occur together in all four images. There is no image in this sample that separates any of these three pairs. Each pair involving soft exudates has three unknown comparisons.
 
 **Example.** Haemorrhage and hard exudate occur together in 4/4 images. Haemorrhage and soft exudate are confirmed together only in image 03.
+
+**Query result**
 
 | Finding A | Finding B | Both present | Exactly one confirmed | Unknown |
 | --- | --- | --- | --- | --- |
@@ -105,7 +109,9 @@ The query pairs images with the same recorded grade. A pair qualifies only if al
 
 **Example.** Images 01 and 03 also differ in how completely soft exudates were annotated. Unknown in 01 versus Present in 03 does not establish a confirmed difference in the finding.
 
-**Query result:** 0 rows.
+**Query result**
+
+0 rows.
 
 [Query file](sparql/cq03.rq)
 
@@ -144,6 +150,8 @@ For a comparison that requires a known soft-exudate status, the query selects im
 
 **Example.** Image 02 has a soft-exudate assessment, but its value is Unknown. Treating it as Absent would change the meaning of the comparison.
 
+**Query result**
+
 | Image | Soft-exudate status |
 | --- | --- |
 | 01 | Unknown |
@@ -175,9 +183,11 @@ SELECT ?image ?status WHERE {
 
 The query counts Present, Absent and Unknown assessments for each finding and recorded split. A blank split means the ontology contains no split assignment for that image.
 
-**Answer.** All four images came from the training archive. There are no evaluation records, no explicit split assignments and no confirmed absent examples. The question also needs a minimum example count.
+**Answer.** None of the four findings can be shown to qualify. All four images came from the training archive, every finding has zero confirmed absent examples, and there are no evaluation records. A larger study would also need a minimum count for “enough.”
 
 **Example.** Microaneurysms have four positives and zero confirmed negatives. Soft exudates have one positive and three unknowns.
+
+**Query result**
 
 | Finding | Split | Present | Absent | Unknown |
 | --- | --- | --- | --- | --- |
@@ -217,6 +227,8 @@ The first membership test looks for a Present haemorrhage assessment. The second
 
 **Example.** Image 04 has haemorrhages present and therefore also qualifies for the broader target.
 
+**Query result**
+
 | Image | Haemorrhage target | Any-finding target |
 | --- | --- | --- |
 | 01 | true | true |
@@ -251,6 +263,8 @@ The query selects the profile shared by images 01, 02 and 04: microaneurysms, ha
 **Answer.** Images 01 (1.34%) and 02 (1.60%) exceed the example cutoff. Image 04 has the same recorded profile and only 0.06% coverage. Image 03 has the highest coverage overall (3.57%) and a different profile because soft exudates are Present.
 
 **Example.** Image 02 and image 04 both have hard exudates. The masks show how much that simple label leaves out: about 1.60% of the estimated retinal field in 02 versus 0.06% in 04.
+
+**Query result**
 
 | Image | Hard-exudate coverage (%) | Above 1% |
 | --- | --- | --- |
@@ -290,7 +304,9 @@ The query selects assessments explicitly marked Absent on a study image. For eac
 
 **Example.** Image 04’s soft-exudate status is Unknown. It does not appear in the absence query.
 
-**Query result:** 0 rows.
+**Query result**
+
+0 rows.
 
 [Query file](sparql/cq08.rq)
 
@@ -319,6 +335,8 @@ For this worked comparison, group A is 01–02 and group B is 03–04. The query
 **Answer.** For the three findings with known statuses in both groups, each rate is 2/2 in A and 2/2 in B. All three tie at a difference of zero percentage points. The soft-exudate difference is undefined, so there is no ranking across all four findings.
 
 **Example.** For soft exudates, group A has 0 known and 2 unknown. Group B has 1 present out of 1 known and 1 unknown. Group A’s rate cannot be called 0%.
+
+**Query result**
 
 | Group | Finding | Present | Known | Unknown |
 | --- | --- | --- | --- | --- |
@@ -362,6 +380,8 @@ The query groups images by their complete four-status profile and any recorded d
 
 **Example.** Only image 03 has all four findings confirmed. Whether that combination is rare in evaluation remains open.
 
+**Query result**
+
 | Split | Microaneurysm | Haemorrhage | Hard exudate | Soft exudate | Images |
 | --- | --- | --- | --- | --- | --- |
 | — | Present | Present | Present | Present | 1 |
@@ -397,6 +417,8 @@ This is a prerequisite check. It counts named haemorrhage regions and their link
 **Answer.** Each image returns zero named haemorrhage regions and zero region measurements. The proposed region pairs cannot be identified from these files.
 
 **Example.** Image 01 has a positive haemorrhage assessment. That record supplies no region identifier, contour or contrast value to compare.
+
+**Query result**
 
 | Image | Haemorrhage regions | Region measurements |
 | --- | --- | --- |
@@ -434,6 +456,8 @@ This prerequisite check counts lesion regions and lists the kinds of numeric mea
 **Answer.** No named lesion regions or region-level numeric values occur on the four images. There is no measured pair to compare.
 
 **Example.** The 135,394 marked hard-exudate pixels in image 02 are the total across its mask. They do not give the area or roundness of any individual lesion.
+
+**Query result**
 
 | Image | Measurement kind | Lesion regions | Distinct values |
 | --- | --- | --- | --- |
@@ -474,6 +498,8 @@ The query lists each image’s recorded grade and available numeric measurement 
 **Answer.** The grade is unrecorded for every image. The only recorded kinds are hard-exudate mask area, retinal-field area estimate and hard-exudate coverage. Brightness, contrast and sharpness are unmeasured.
 
 **Example.** Images 01 and 02 share a finding profile. Their coverage values are available, while a same-grade brightness comparison is still unresolved.
+
+**Query result**
 
 | Image | Grade | Measurement kind |
 | --- | --- | --- |
@@ -520,6 +546,8 @@ The query counts typed lesion regions, image landmarks and numeric region measur
 
 **Example.** Image 03 has an estimated retinal-field area. That number gives neither a lesion centre nor a fovea coordinate.
 
+**Query result**
+
 | Image | Typed regions | Image landmarks | Landmark-relative measurements |
 | --- | --- | --- | --- |
 | 01 | 0 | 0 | 0 |
@@ -561,6 +589,8 @@ This prerequisite check counts lesion-level measurements on the four images, lan
 **Answer.** Two examples are unsupported: “large lesion” needs an individual lesion area and a size threshold; “near the fovea” needs a lesion-to-fovea distance and a proximity threshold. The files have none of the three checked record types.
 
 **Example.** The 1% threshold in CQ7 is a filter on total image-level coverage. It supplies no rule for labelling a single lesion as large.
+
+**Query result**
 
 | Record type | Count |
 | --- | --- |
