@@ -1,0 +1,15 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?item (COUNT(DISTINCT ?record) AS ?records) WHERE {
+  VALUES ?item { "lesion measurement" "landmark-relative measurement" "rule condition" }
+  OPTIONAL {
+    { ?region r:regionOf ?image ; r:hasMeasurement ?record .
+      VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+      BIND("lesion measurement" AS ?item) }
+    UNION
+    { ?record r:relativeToLandmark ?landmark .
+      BIND("landmark-relative measurement" AS ?item) }
+    UNION
+    { ?rule r:hasCondition ?record . BIND("rule condition" AS ?item) }
+  }
+} GROUP BY ?item ORDER BY ?item

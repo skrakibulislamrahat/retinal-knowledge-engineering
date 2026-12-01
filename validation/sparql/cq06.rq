@@ -1,0 +1,8 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?haemorrhageTarget ?anyFindingTarget WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  BIND(EXISTS { ?a r:assessesImage ?image ; r:forFindingType r:Haemorrhage ;
+                   r:hasStatus r:Present } AS ?haemorrhageTarget)
+  BIND(EXISTS { ?b r:assessesImage ?image ; r:hasStatus r:Present } AS ?anyFindingTarget)
+} ORDER BY ?image

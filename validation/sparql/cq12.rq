@@ -1,0 +1,13 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?kind (COUNT(DISTINCT ?region) AS ?lesionRegions)
+                    (COUNT(DISTINCT ?value) AS ?recordedValues) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL {
+    ?region r:regionOf ?image .
+    OPTIONAL {
+      ?region r:hasMeasurement ?m .
+      ?m r:hasQuantityKind ?kind ; r:hasNumericValue ?value .
+    }
+  }
+} GROUP BY ?image ?kind ORDER BY ?image ?kind

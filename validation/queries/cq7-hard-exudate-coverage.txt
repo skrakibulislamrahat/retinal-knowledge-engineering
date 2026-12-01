@@ -1,0 +1,6 @@
+RetinalImage
+and inverse assessesImage some
+    (forFindingType value SoftExudate and hasStatus value Unknown)
+and hasMeasurement some
+    (hasQuantityKind value HardExudateCoverage
+     and hasNumericValue some xsd:decimal[> 1.0])

@@ -1,0 +1,11 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?group ?finding
+       (SUM(IF(?s = r:Present, 1, 0)) AS ?present)
+       (SUM(IF(?s != r:Unknown, 1, 0)) AS ?known)
+       (SUM(IF(?s = r:Unknown, 1, 0)) AS ?unknown)
+WHERE {
+  VALUES (?image ?group) { (r:iDRiD_01 "A") (r:iDRiD_02 "A")
+                           (r:iDRiD_03 "B") (r:iDRiD_04 "B") }
+  ?a r:assessesImage ?image ; r:forFindingType ?finding ; r:hasStatus ?s .
+} GROUP BY ?group ?finding ORDER BY ?group ?finding

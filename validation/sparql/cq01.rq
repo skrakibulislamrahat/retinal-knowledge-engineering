@@ -1,0 +1,11 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?haemorrhage ?hardExudate ?group WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?h r:assessesImage ?image ; r:forFindingType r:Haemorrhage ; r:hasStatus ?haemorrhage .
+  ?e r:assessesImage ?image ; r:forFindingType r:HardExudate ; r:hasStatus ?hardExudate .
+  BIND(IF(?haemorrhage = r:Unknown || ?hardExudate = r:Unknown, "unknown",
+       IF(?haemorrhage = r:Present && ?hardExudate = r:Present, "both",
+       IF(?haemorrhage = r:Present, "haemorrhage only",
+       IF(?hardExudate = r:Present, "hard exudates only", "neither")))) AS ?group)
+} ORDER BY ?image

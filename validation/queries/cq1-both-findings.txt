@@ -1,0 +1,5 @@
+RetinalImage
+and inverse assessesImage some
+    (forFindingType value Haemorrhage and hasStatus value Present)
+and inverse assessesImage some
+    (forFindingType value HardExudate and hasStatus value Present)

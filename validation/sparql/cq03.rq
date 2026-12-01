@@ -1,0 +1,17 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?left ?right ?grade
+WHERE {
+  VALUES ?left  { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  VALUES ?right { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  FILTER(STR(?left) < STR(?right))
+  ?left r:hasRecordedGrade ?grade .
+  ?right r:hasRecordedGrade ?grade .
+  VALUES ?finding { r:Microaneurysm r:Haemorrhage r:HardExudate r:SoftExudate }
+  ?a r:assessesImage ?left ; r:forFindingType ?finding ; r:hasStatus ?s1 .
+  ?b r:assessesImage ?right ; r:forFindingType ?finding ; r:hasStatus ?s2 .
+  FILTER(?s1 IN (r:Present, r:Absent) && ?s2 IN (r:Present, r:Absent))
+}
+GROUP BY ?left ?right ?grade
+HAVING(COUNT(DISTINCT ?finding) = 4 && SUM(IF(?s1 != ?s2, 1, 0)) = 1)
+ORDER BY ?left ?right

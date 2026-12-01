@@ -1,0 +1,8 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?finding ?assessment ?annotation ?rule WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?assessment r:assessesImage ?image ; r:forFindingType ?finding ; r:hasStatus r:Absent .
+  OPTIONAL { ?annotation r:supports ?assessment }
+  OPTIONAL { ?assessment r:determinedBy ?rule }
+} ORDER BY ?image ?finding

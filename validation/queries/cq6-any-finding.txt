@@ -1,0 +1,2 @@
+RetinalImage and inverse assessesImage some
+    (FindingAssessment and hasStatus value Present)

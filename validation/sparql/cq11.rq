@@ -1,0 +1,10 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image (COUNT(DISTINCT ?region) AS ?haemorrhageRegions)
+              (COUNT(DISTINCT ?measure) AS ?regionMeasurements) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL {
+    ?region r:regionOf ?image ; r:hasType r:Haemorrhage .
+    OPTIONAL { ?region r:hasMeasurement ?measure }
+  }
+} GROUP BY ?image ORDER BY ?image

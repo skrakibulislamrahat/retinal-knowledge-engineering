@@ -1,0 +1,13 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?first ?second
+       (SUM(IF(?s1 = r:Present && ?s2 = r:Present, 1, 0)) AS ?both)
+       (SUM(IF((?s1 = r:Present && ?s2 = r:Absent) ||
+               (?s1 = r:Absent && ?s2 = r:Present), 1, 0)) AS ?oneOnly)
+       (SUM(IF(?s1 = r:Unknown || ?s2 = r:Unknown, 1, 0)) AS ?unknown)
+WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?a r:assessesImage ?image ; r:forFindingType ?first ; r:hasStatus ?s1 .
+  ?b r:assessesImage ?image ; r:forFindingType ?second ; r:hasStatus ?s2 .
+  FILTER(STR(?first) < STR(?second))
+} GROUP BY ?first ?second ORDER BY ?first ?second

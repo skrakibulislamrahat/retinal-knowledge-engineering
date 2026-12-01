@@ -1,0 +1,12 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?coverage (?coverage > 1.0 AS ?aboveOnePercent) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?ma r:assessesImage ?image ; r:forFindingType r:Microaneurysm ; r:hasStatus r:Present .
+  ?he r:assessesImage ?image ; r:forFindingType r:Haemorrhage ; r:hasStatus r:Present .
+  ?ex r:assessesImage ?image ; r:forFindingType r:HardExudate ; r:hasStatus r:Present .
+  ?se r:assessesImage ?image ; r:forFindingType r:SoftExudate ; r:hasStatus r:Unknown .
+  ?image r:hasMeasurement ?m .
+  ?m r:hasQuantityKind r:HardExudateCoverage ; r:hasUnit r:Percent ;
+     r:hasNumericValue ?coverage .
+} ORDER BY ?image

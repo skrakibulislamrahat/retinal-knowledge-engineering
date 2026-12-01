@@ -1,0 +1,10 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT DISTINCT ?image ?grade ?kind WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL { ?image r:hasRecordedGrade ?grade }
+  OPTIONAL {
+    ?image r:hasMeasurement ?m .
+    ?m r:hasQuantityKind ?kind ; r:hasNumericValue ?value .
+  }
+} ORDER BY ?image ?kind

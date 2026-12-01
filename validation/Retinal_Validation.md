@@ -1,136 +1,626 @@
 # Retinal ontology validation
 
-**CS 7810 · IDRiD training images 01–04 · November 30, 2026**
+Four IDRiD training images (01–04) were assessed for four findings. Each of the 16 assessments has one image, one finding type and one status. The OWL and Turtle exports returned identical results for the 15 SPARQL queries below. Where the data cannot answer a question, the result identifies the missing inputs.
 
-Both ontology exports gave the same answers. Each image has four assessments, one per finding. Thirteen are `Present` and three are `Unknown`. The four older `Demo_` individuals are examples of the status vocabulary and are excluded from all image counts.
-
-| Training image | Microaneurysm | Haemorrhage | Hard exudate | Soft exudate |
+| Image | Microaneurysm | Haemorrhage | Hard exudate | Soft exudate |
 | --- | --- | --- | --- | --- |
 | 01 | Present | Present | Present | Unknown |
 | 02 | Present | Present | Present | Unknown |
 | 03 | Present | Present | Present | Present |
 | 04 | Present | Present | Present | Unknown |
 
-The prior mask check found marked pixels for each positive entry. Only image 03 had a verified soft-exudate mark. There was no explicit evidence of absence for 01, 02 or 04.
+The masks support 13 positive assessments. Only image 03 had a verified soft-exudate marking. The evidence for 01, 02 and 04 did not establish absence. In the results below, a dash means the query returned no value for that field.
 
-## Results for the 15 competency questions
+[Original competency questions](../competency-questions/competency-questions.md) · [Schema diagram](../schema/Retinal_Schema_Connected.pdf) · [OWL](../ontology/Retinal_IDRiD_01-04.owl) · [Turtle](../ontology/Retinal_IDRiD_01-04.ttl)
 
-The question numbers follow the [original list](https://github.com/skrakibulislamrahat/retinal-knowledge-engineering/blob/237a78df2d44475d711fe82ad2daff185dda399c/competency-questions/competency-questions.md). An unresolved comparison means that the required records or comparison rule are missing from the saved ontology. A zero below counts explicit records in these files.
+[CQ1 Both findings](#cq1) · [CQ2 Co-occurrence](#cq2) · [CQ3 Same grade](#cq3) · [CQ4 Incomplete annotations](#cq4) · [CQ5 Split balance](#cq5) · [CQ6 Changed target](#cq6) · [CQ7 Retinal coverage](#cq7) · [CQ8 Absence evidence](#cq8) · [CQ9 Group rates](#cq9) · [CQ10 Rare combinations](#cq10) · [CQ11 Shape and contrast](#cq11) · [CQ12 Area and shape](#cq12) · [CQ13 Image quality](#cq13) · [CQ14 Fovea distance](#cq14) · [CQ15 Descriptive labels](#cq15)
 
-| | Question | Result for these four images |
-| --- | --- | --- |
-| **CQ1** | Which images have both haemorrhages and hard exudates, only one, or neither? | All four have both. The other groups are empty. |
-| **CQ2** | Which findings always occur together in this sample? | Microaneurysms, haemorrhages and hard exudates are present in all four images. Any pair of the three has the same four positive examples. The three unknown soft-exudate results prevent the same conclusion for soft exudates. |
-| **CQ3** | Which images have the same disease grade but differ in one finding only? | Undetermined. None of the four images has a recorded disease grade. The only variation in the status table is soft exudate, where `Present` and `Unknown` do not establish a confirmed difference in the finding. |
-| **CQ4** | Which images should be excluded if the comparison requires complete annotations? | For a comparison requiring a known soft-exudate status, exclude 01, 02 and 04. Only 03 qualifies. All four qualify if the comparison requires only haemorrhage and hard-exudate statuses. |
-| **CQ5** | Which findings have enough present and absent examples in development and evaluation? | No finding has even one confirmed absent example in these four training images. There are no evaluation images in this project and no minimum count is specified. Counts across the two splits remain open. |
-| **CQ6** | Which images change groups when haemorrhage is replaced by any present finding? | None. The haemorrhage group and the any-finding group both contain 01, 02, 03 and 04. |
-| **CQ7** | Which images share findings but differ in the proportion of retina covered? | Images 01, 02 and 04 have the same recorded profile: three findings present and soft exudates unknown. Hard exudates cover approximately 1.34%, 1.60% and 0.06% of their respective estimated retinal fields. At a 1% demonstration cutoff, 01 and 02 qualify. Image 03 has a different profile because soft exudates are present. |
-| **CQ8** | What evidence and rule support an absent finding? | There are zero `Absent` assessments linked to these four images. The `Absent` demonstration record belongs to no image. There is therefore no real-image absence claim to trace. |
-| **CQ9** | Which finding shows the largest difference in presence rate between two groups? | As a small numerical check, compare 01–02 with 03–04. For microaneurysms, haemorrhages and hard exudates, both groups are 2/2 present, a difference of zero. For soft exudates, 01–02 have two unknowns. Images 03–04 have one present and one unknown. With only known results in the denominator, the first group has no rate. A largest difference across all four findings cannot be determined. |
-| **CQ10** | Which development-set finding combinations are too rare in evaluation? | Image 03 has all four findings confirmed. The other three training images each have three confirmed findings and a fourth unknown. Comparing frequencies needs evaluation images and a minimum count for “too rare.” |
-| **CQ11** | Which haemorrhage regions have similar shapes but different colour or contrast? | Undetermined. All four images contain haemorrhages, but no individual region has a shape, colour or contrast measurement. The comparison also needs a rule for how close two shapes must be. |
-| **CQ12** | Which lesion regions have similar areas but different roundness or elongation? | Undetermined. There are no named lesion regions with area, roundness or elongation values, and no tolerance for matching areas. |
-| **CQ13** | Which images match in grade and findings but differ in brightness, contrast or sharpness? | Undetermined. This comparison needs image-level disease grades, comparable finding statuses and at least one of those image-quality measurements. The image-level hard-exudate measurements do not supply grades or image-quality measurements. |
-| **CQ14** | Which lesions match in type and area but differ in distance from the fovea? | Undetermined. This requires individual lesions with type and area, a fovea coordinate in the same image frame, and a defined distance, such as lesion-centre to fovea-centre. None of those distances is recorded. |
-| **CQ15** | Which descriptive labels lack the measurements or rules needed to assign them? | For example, “large lesion” needs an area and a size cutoff. “Near the fovea” needs a distance and a cutoff. The new areas describe the total hard-exudate marking per image. Neither label can be assigned to individual lesions here. These are examples. The ontology has no list of candidate labels or populated rules for an exhaustive check. |
+<a id="cq1"></a>
 
-For CQ9, the split by image number is an illustration. The ontology defines no clinical groups. The rate is the number present divided by the number with a known status. Unknowns are counted separately.
+## CQ1. Which images contain both hemorrhages and hard exudates, only one, or neither, according to their annotations?
 
-## Checks on both files
+The query puts each image in a group using its two recorded statuses. An unknown status stays separate from a confirmed negative.
 
-- The OWL and Turtle files contain the same 341 axioms, including 221 logical axioms. HermiT 1.4.3.456 classified both as consistent, with zero unsatisfiable named classes.
-- All 16 image–finding pairs occur once. Each has one explicit `assessesImage`, one `forFindingType` and one `hasStatus` value. Logical consistency alone cannot establish that every link was explicitly entered.
-- In a temporary copy, adding `Absent` to image 04’s `Unknown` soft-exudate assessment made the ontology inconsistent. Both saved exports retain the original single status.
-- The graph has 12 image-level measurements: a hard-exudate mask area, a retinal-field area estimate and a coverage percentage for each image. Image grades, split memberships, fovea locations and individual lesion regions have no explicit links. It also contains no named comparison groups, rules or selection conditions. Those checks establish which comparisons currently lack inputs.
+**Answer.** All four images have both findings. None falls into the haemorrhage-only, hard-exudate-only or neither group.
 
-## Four live queries in Protégé
+**Example.** Image 01 has a Present assessment for each finding, so its group is **both**.
 
-Open `Retinal_IDRiD_01-04.owl`. Select **Reasoner → HermiT → Start reasoner**. Open **DL Query**, select **Instances**, paste one expression at a time and select **Execute**. These queries return images. The expression `inverse assessesImage` follows the link from an image back to its assessment.
+| Image | Haemorrhage | Hard exudate | Group |
+| --- | --- | --- | --- |
+| 01 | Present | Present | both |
+| 02 | Present | Present | both |
+| 03 | Present | Present | both |
+| 04 | Present | Present | both |
 
-### CQ1. Both findings present
+[Query file](sparql/cq01.rq)
 
-```text
-RetinalImage
-and inverse assessesImage some
-    (forFindingType value Haemorrhage and hasStatus value Present)
-and inverse assessesImage some
-    (forFindingType value HardExudate and hasStatus value Present)
-```
-
-**Returned** 01, 02, 03 and 04. The two conditions can match two different assessments of the same image.
-
-### CQ4. Images excluded from a soft-exudate comparison
-
-```text
-RetinalImage
-and inverse assessesImage some
-    (forFindingType value SoftExudate and hasStatus value Unknown)
-```
-
-**Returned** 01, 02 and 04. Each has a recorded `Unknown`. If the comparison requires a known soft-exudate status, 03 is the only eligible image.
-
-### CQ6. Change the target and compare the results
-
-First select the images with haemorrhage present.
-
-```text
-RetinalImage and inverse assessesImage some
-    (forFindingType value Haemorrhage and hasStatus value Present)
-```
-
-Then select images with any assessment marked present.
-
-```text
-RetinalImage and inverse assessesImage some
-    (FindingAssessment and hasStatus value Present)
-```
-
-**Both returned** 01, 02, 03 and 04. No image entered or left the group.
-
-### CQ7. How much of the retinal field do hard exudates cover?
-
-Images 01, 02 and 04 have the same recorded finding statuses. To compare them, select the images in that group where hard exudates cover more than 1% of the estimated visible retinal field. All four images already have microaneurysms, haemorrhages and hard exudates recorded as present, so the soft-exudate status distinguishes the two observed profiles.
-
-```text
-RetinalImage
-and inverse assessesImage some
-    (forFindingType value SoftExudate and hasStatus value Unknown)
-and hasMeasurement some
-    (hasQuantityKind value HardExudateCoverage
-     and hasNumericValue some xsd:decimal[> 1.0])
-```
-
-**Returned** `iDRiD_01` and `iDRiD_02` in both exports. Image 04 falls below the cutoff. Image 03 has the highest overall coverage but belongs to the other profile. The 1% cutoff is an example for this query. It has no clinical interpretation.
-
-| Image | Hard-exudate pixels | Estimated retinal-field pixels | Coverage | Soft exudates |
-| --- | ---: | ---: | ---: | --- |
-| 01 | 113,286 | 8,472,370 | 1.3371% | Unknown |
-| 02 | 135,394 | 8,436,327 | 1.6049% | Unknown |
-| 03 | 301,586 | 8,444,496 | 3.5714% | Present |
-| 04 | 5,557 | 9,705,716 | 0.0573% | Unknown |
-
-**Measurement method.** Pair each training photograph (`IDRiD_01.jpg` through `IDRiD_04.jpg`) with its matching `_EX.tif` expert mask from the [IDRiD segmentation dataset](https://idrid.grand-challenge.org/Data/). Both files in every pair are 4,288 × 2,848 pixels. Count pixels with mask index 1. To estimate the visible retinal field, keep pixels with red-channel intensity above 20 on the original 8-bit image, retain the largest 8-connected component, and fill its enclosed holes. The field boundary was checked against each photograph. All marked hard-exudate pixels were inside the estimated field.
-
-Coverage is 100 × marked pixels / estimated field pixels. The ontology stores the percentage to six decimal places. Changing the red-channel threshold to 15 or 25 returned the same two images at the 1% cutoff. The pixel totals refer to all hard-exudate markings in an image, not to the area of an individual lesion.
-
-## Repeat the explicit-link check
-
-Run this SPARQL query against either export. Every `iDRiD_` assessment returns `1, 1, 1`. The four `Demo_` rows have deliberately incomplete links.
+<details>
+<summary>SPARQL</summary>
 
 ```sparql
 PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
-SELECT ?ass (COUNT(DISTINCT ?im) AS ?images)
-            (COUNT(DISTINCT ?f) AS ?findings)
-            (COUNT(DISTINCT ?s) AS ?statuses)
-WHERE {
-  ?ass a r:FindingAssessment .
-  OPTIONAL { ?ass r:assessesImage ?im }
-  OPTIONAL { ?ass r:forFindingType ?f }
-  OPTIONAL { ?ass r:hasStatus ?s }
-}
-GROUP BY ?ass
-ORDER BY ?ass
+
+SELECT ?image ?haemorrhage ?hardExudate ?group WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?h r:assessesImage ?image ; r:forFindingType r:Haemorrhage ; r:hasStatus ?haemorrhage .
+  ?e r:assessesImage ?image ; r:forFindingType r:HardExudate ; r:hasStatus ?hardExudate .
+  BIND(IF(?haemorrhage = r:Unknown || ?hardExudate = r:Unknown, "unknown",
+       IF(?haemorrhage = r:Present && ?hardExudate = r:Present, "both",
+       IF(?haemorrhage = r:Present, "haemorrhage only",
+       IF(?hardExudate = r:Present, "hard exudates only", "neither")))) AS ?group)
+} ORDER BY ?image
 ```
 
-[OWL and Turtle files used for validation](https://github.com/skrakibulislamrahat/retinal-knowledge-engineering/tree/main/ontology)
+</details>
+
+<a id="cq2"></a>
+
+## CQ2. Which two finding types cannot be compared separately because there are no annotated examples of one without the other?
+
+The query checks each unordered pair of findings once. It counts images with both present, with one confirmed present and the other confirmed absent, and with either status unknown.
+
+**Answer.** Microaneurysm–haemorrhage, microaneurysm–hard exudate and haemorrhage–hard exudate occur together in all four images. There is no image in this sample that separates any of these three pairs. Each pair involving soft exudates has three unknown comparisons.
+
+**Example.** Haemorrhage and hard exudate occur together in 4/4 images. Haemorrhage and soft exudate are confirmed together only in image 03.
+
+| Finding A | Finding B | Both present | Exactly one confirmed | Unknown |
+| --- | --- | --- | --- | --- |
+| Haemorrhage | Hard exudate | 4 | 0 | 0 |
+| Haemorrhage | Microaneurysm | 4 | 0 | 0 |
+| Haemorrhage | Soft exudate | 1 | 0 | 3 |
+| Hard exudate | Microaneurysm | 4 | 0 | 0 |
+| Hard exudate | Soft exudate | 1 | 0 | 3 |
+| Microaneurysm | Soft exudate | 1 | 0 | 3 |
+
+[Query file](sparql/cq02.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?first ?second
+       (SUM(IF(?s1 = r:Present && ?s2 = r:Present, 1, 0)) AS ?both)
+       (SUM(IF((?s1 = r:Present && ?s2 = r:Absent) ||
+               (?s1 = r:Absent && ?s2 = r:Present), 1, 0)) AS ?oneOnly)
+       (SUM(IF(?s1 = r:Unknown || ?s2 = r:Unknown, 1, 0)) AS ?unknown)
+WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?a r:assessesImage ?image ; r:forFindingType ?first ; r:hasStatus ?s1 .
+  ?b r:assessesImage ?image ; r:forFindingType ?second ; r:hasStatus ?s2 .
+  FILTER(STR(?first) < STR(?second))
+} GROUP BY ?first ?second ORDER BY ?first ?second
+```
+
+</details>
+
+<a id="cq3"></a>
+
+## CQ3. Which images have the same disease grade but differ in one finding while matching on the other assessed findings?
+
+The query pairs images with the same recorded grade. A pair qualifies only if all four findings have known statuses in both images and exactly one status differs.
+
+**Answer.** No qualifying pair. None of the four images has a recorded grade, so the same-grade comparison cannot be evaluated.
+
+**Example.** Images 01 and 03 also differ in how completely soft exudates were annotated. Unknown in 01 versus Present in 03 does not establish a confirmed difference in the finding.
+
+**Query result:** 0 rows.
+
+[Query file](sparql/cq03.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?left ?right ?grade
+WHERE {
+  VALUES ?left  { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  VALUES ?right { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  FILTER(STR(?left) < STR(?right))
+  ?left r:hasRecordedGrade ?grade .
+  ?right r:hasRecordedGrade ?grade .
+  VALUES ?finding { r:Microaneurysm r:Haemorrhage r:HardExudate r:SoftExudate }
+  ?a r:assessesImage ?left ; r:forFindingType ?finding ; r:hasStatus ?s1 .
+  ?b r:assessesImage ?right ; r:forFindingType ?finding ; r:hasStatus ?s2 .
+  FILTER(?s1 IN (r:Present, r:Absent) && ?s2 IN (r:Present, r:Absent))
+}
+GROUP BY ?left ?right ?grade
+HAVING(COUNT(DISTINCT ?finding) = 4 && SUM(IF(?s1 != ?s2, 1, 0)) = 1)
+ORDER BY ?left ?right
+```
+
+</details>
+
+<a id="cq4"></a>
+
+## CQ4. Which images must be excluded from a comparison because the required annotations are incomplete?
+
+For a comparison that requires a known soft-exudate status, the query selects images with an explicitly unknown or missing status.
+
+**Answer.** Exclude 01, 02 and 04. Image 03 is eligible. A comparison that requires only haemorrhage and hard-exudate statuses can use all four images.
+
+**Example.** Image 02 has a soft-exudate assessment, but its value is Unknown. Treating it as Absent would change the meaning of the comparison.
+
+| Image | Soft-exudate status |
+| --- | --- |
+| 01 | Unknown |
+| 02 | Unknown |
+| 04 | Unknown |
+
+[Query file](sparql/cq04.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?status WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL {
+    ?a r:assessesImage ?image ; r:forFindingType r:SoftExudate ; r:hasStatus ?status .
+  }
+  FILTER(!BOUND(?status) || ?status = r:Unknown)
+} ORDER BY ?image
+```
+
+</details>
+
+<a id="cq5"></a>
+
+## CQ5. Which findings have enough present and absent examples in both the development and evaluation sets?
+
+The query counts Present, Absent and Unknown assessments for each finding and recorded split. A blank split means the ontology contains no split assignment for that image.
+
+**Answer.** All four images came from the training archive. There are no evaluation records, no explicit split assignments and no confirmed absent examples. The question also needs a minimum example count.
+
+**Example.** Microaneurysms have four positives and zero confirmed negatives. Soft exudates have one positive and three unknowns.
+
+| Finding | Split | Present | Absent | Unknown |
+| --- | --- | --- | --- | --- |
+| Haemorrhage | — | 4 | 0 | 0 |
+| Hard exudate | — | 4 | 0 | 0 |
+| Microaneurysm | — | 4 | 0 | 0 |
+| Soft exudate | — | 1 | 0 | 3 |
+
+[Query file](sparql/cq05.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?finding ?split
+       (SUM(IF(?s = r:Present, 1, 0)) AS ?present)
+       (SUM(IF(?s = r:Absent, 1, 0)) AS ?absent)
+       (SUM(IF(?s = r:Unknown, 1, 0)) AS ?unknown)
+WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?a r:assessesImage ?image ; r:forFindingType ?finding ; r:hasStatus ?s .
+  OPTIONAL { ?image r:assignedTo ?split }
+} GROUP BY ?finding ?split ORDER BY ?finding ?split
+```
+
+</details>
+
+<a id="cq6"></a>
+
+## CQ6. Which images change groups when the target changes from hemorrhage to any included lesion type?
+
+The first membership test looks for a Present haemorrhage assessment. The second looks for any Present finding assessment on the same image.
+
+**Answer.** The two groups are identical. All four images qualify for both, so zero images change groups.
+
+**Example.** Image 04 has haemorrhages present and therefore also qualifies for the broader target.
+
+| Image | Haemorrhage target | Any-finding target |
+| --- | --- | --- |
+| 01 | true | true |
+| 02 | true | true |
+| 03 | true | true |
+| 04 | true | true |
+
+[Query file](sparql/cq06.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?haemorrhageTarget ?anyFindingTarget WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  BIND(EXISTS { ?a r:assessesImage ?image ; r:forFindingType r:Haemorrhage ;
+                   r:hasStatus r:Present } AS ?haemorrhageTarget)
+  BIND(EXISTS { ?b r:assessesImage ?image ; r:hasStatus r:Present } AS ?anyFindingTarget)
+} ORDER BY ?image
+```
+
+</details>
+
+<a id="cq7"></a>
+
+## CQ7. Which images contain the same finding types but differ in the proportion of retinal area covered by a chosen finding?
+
+The query selects the profile shared by images 01, 02 and 04: microaneurysms, haemorrhages and hard exudates Present, soft exudates Unknown. It retrieves the hard-exudate coverage percentage for each image and tests whether it exceeds 1%.
+
+**Answer.** Images 01 (1.34%) and 02 (1.60%) exceed the example cutoff. Image 04 has the same recorded profile and only 0.06% coverage. Image 03 has the highest coverage overall (3.57%) and a different profile because soft exudates are Present.
+
+**Example.** Image 02 and image 04 both have hard exudates. The masks show how much that simple label leaves out: about 1.60% of the estimated retinal field in 02 versus 0.06% in 04.
+
+| Image | Hard-exudate coverage (%) | Above 1% |
+| --- | --- | --- |
+| 01 | 1.337123 | true |
+| 02 | 1.604893 | true |
+| 04 | 0.057255 | false |
+
+[Query file](sparql/cq07.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?coverage (?coverage > 1.0 AS ?aboveOnePercent) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?ma r:assessesImage ?image ; r:forFindingType r:Microaneurysm ; r:hasStatus r:Present .
+  ?he r:assessesImage ?image ; r:forFindingType r:Haemorrhage ; r:hasStatus r:Present .
+  ?ex r:assessesImage ?image ; r:forFindingType r:HardExudate ; r:hasStatus r:Present .
+  ?se r:assessesImage ?image ; r:forFindingType r:SoftExudate ; r:hasStatus r:Unknown .
+  ?image r:hasMeasurement ?m .
+  ?m r:hasQuantityKind r:HardExudateCoverage ; r:hasUnit r:Percent ;
+     r:hasNumericValue ?coverage .
+} ORDER BY ?image
+```
+
+</details>
+
+<a id="cq8"></a>
+
+## CQ8. What annotation evidence and rule support calling a chosen finding absent in each image?
+
+The query selects assessments explicitly marked Absent on a study image. For each match it retrieves the supporting annotation and the rule, when recorded.
+
+**Answer.** Zero rows. There is no real-image absence claim in these files for which evidence or a rule can be traced.
+
+**Example.** Image 04’s soft-exudate status is Unknown. It does not appear in the absence query.
+
+**Query result:** 0 rows.
+
+[Query file](sparql/cq08.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?finding ?assessment ?annotation ?rule WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?assessment r:assessesImage ?image ; r:forFindingType ?finding ; r:hasStatus r:Absent .
+  OPTIONAL { ?annotation r:supports ?assessment }
+  OPTIONAL { ?assessment r:determinedBy ?rule }
+} ORDER BY ?image ?finding
+```
+
+</details>
+
+<a id="cq9"></a>
+
+## CQ9. Which findings have the largest difference in presence rate between two image groups, with unknown cases counted separately?
+
+For this worked comparison, group A is 01–02 and group B is 03–04. The query counts positive, known and unknown statuses. Presence rate is positive divided by known; a group with zero known statuses has no rate.
+
+**Answer.** For the three findings with known statuses in both groups, each rate is 2/2 in A and 2/2 in B. All three tie at a difference of zero percentage points. The soft-exudate difference is undefined, so there is no ranking across all four findings.
+
+**Example.** For soft exudates, group A has 0 known and 2 unknown. Group B has 1 present out of 1 known and 1 unknown. Group A’s rate cannot be called 0%.
+
+| Group | Finding | Present | Known | Unknown |
+| --- | --- | --- | --- | --- |
+| A | Haemorrhage | 2 | 2 | 0 |
+| A | Hard exudate | 2 | 2 | 0 |
+| A | Microaneurysm | 2 | 2 | 0 |
+| A | Soft exudate | 0 | 0 | 2 |
+| B | Haemorrhage | 2 | 2 | 0 |
+| B | Hard exudate | 2 | 2 | 0 |
+| B | Microaneurysm | 2 | 2 | 0 |
+| B | Soft exudate | 1 | 1 | 1 |
+
+[Query file](sparql/cq09.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?group ?finding
+       (SUM(IF(?s = r:Present, 1, 0)) AS ?present)
+       (SUM(IF(?s != r:Unknown, 1, 0)) AS ?known)
+       (SUM(IF(?s = r:Unknown, 1, 0)) AS ?unknown)
+WHERE {
+  VALUES (?image ?group) { (r:iDRiD_01 "A") (r:iDRiD_02 "A")
+                           (r:iDRiD_03 "B") (r:iDRiD_04 "B") }
+  ?a r:assessesImage ?image ; r:forFindingType ?finding ; r:hasStatus ?s .
+} GROUP BY ?group ?finding ORDER BY ?group ?finding
+```
+
+</details>
+
+<a id="cq10"></a>
+
+## CQ10. Which finding combinations occur in development data but have too few examples in evaluation data?
+
+The query groups images by their complete four-status profile and any recorded dataset split, then counts images in each group.
+
+**Answer.** Two profiles occur in the training sample. Three images share the three-present/one-unknown profile, and one image has four findings present. Evaluation frequencies and a cutoff for ‘too few’ are unavailable.
+
+**Example.** Only image 03 has all four findings confirmed. Whether that combination is rare in evaluation remains open.
+
+| Split | Microaneurysm | Haemorrhage | Hard exudate | Soft exudate | Images |
+| --- | --- | --- | --- | --- | --- |
+| — | Present | Present | Present | Present | 1 |
+| — | Present | Present | Present | Unknown | 3 |
+
+[Query file](sparql/cq10.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?split ?micro ?haem ?hard ?soft (COUNT(DISTINCT ?image) AS ?images)
+WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?ma r:assessesImage ?image ; r:forFindingType r:Microaneurysm ; r:hasStatus ?micro .
+  ?he r:assessesImage ?image ; r:forFindingType r:Haemorrhage ; r:hasStatus ?haem .
+  ?ex r:assessesImage ?image ; r:forFindingType r:HardExudate ; r:hasStatus ?hard .
+  ?se r:assessesImage ?image ; r:forFindingType r:SoftExudate ; r:hasStatus ?soft .
+  OPTIONAL { ?image r:assignedTo ?split }
+} GROUP BY ?split ?micro ?haem ?hard ?soft ORDER BY ?soft
+```
+
+</details>
+
+<a id="cq11"></a>
+
+## CQ11. Which hemorrhage regions have similar measured shapes but different colors or contrast?
+
+This is a prerequisite check. It counts named haemorrhage regions and their linked measurements on each image. The intended comparison needs region-level shape and colour or contrast values, plus a shape-similarity criterion.
+
+**Answer.** Each image returns zero named haemorrhage regions and zero region measurements. The proposed region pairs cannot be identified from these files.
+
+**Example.** Image 01 has a positive haemorrhage assessment. That record supplies no region identifier, contour or contrast value to compare.
+
+| Image | Haemorrhage regions | Region measurements |
+| --- | --- | --- |
+| 01 | 0 | 0 |
+| 02 | 0 | 0 |
+| 03 | 0 | 0 |
+| 04 | 0 | 0 |
+
+[Query file](sparql/cq11.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image (COUNT(DISTINCT ?region) AS ?haemorrhageRegions)
+              (COUNT(DISTINCT ?measure) AS ?regionMeasurements) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL {
+    ?region r:regionOf ?image ; r:hasType r:Haemorrhage .
+    OPTIONAL { ?region r:hasMeasurement ?measure }
+  }
+} GROUP BY ?image ORDER BY ?image
+```
+
+</details>
+
+<a id="cq12"></a>
+
+## CQ12. Which lesion regions have similar measured areas but different roundness or elongation?
+
+This prerequisite check counts lesion regions and lists the kinds of numeric measurements attached to them. A comparison of similar areas also needs an area tolerance and a roundness or elongation measure.
+
+**Answer.** No named lesion regions or region-level numeric values occur on the four images. There is no measured pair to compare.
+
+**Example.** The 135,394 marked hard-exudate pixels in image 02 are the total across its mask. They do not give the area or roundness of any individual lesion.
+
+| Image | Measurement kind | Lesion regions | Distinct values |
+| --- | --- | --- | --- |
+| 01 | — | 0 | 0 |
+| 02 | — | 0 | 0 |
+| 03 | — | 0 | 0 |
+| 04 | — | 0 | 0 |
+
+[Query file](sparql/cq12.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image ?kind (COUNT(DISTINCT ?region) AS ?lesionRegions)
+                    (COUNT(DISTINCT ?value) AS ?recordedValues) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL {
+    ?region r:regionOf ?image .
+    OPTIONAL {
+      ?region r:hasMeasurement ?m .
+      ?m r:hasQuantityKind ?kind ; r:hasNumericValue ?value .
+    }
+  }
+} GROUP BY ?image ?kind ORDER BY ?image ?kind
+```
+
+</details>
+
+<a id="cq13"></a>
+
+## CQ13. Which images have the same disease grade and finding types but different brightness, contrast or sharpness?
+
+The query lists each image’s recorded grade and available numeric measurement kinds. The proposed match needs a shared grade, comparable finding statuses and at least one image-quality measure.
+
+**Answer.** The grade is unrecorded for every image. The only recorded kinds are hard-exudate mask area, retinal-field area estimate and hard-exudate coverage. Brightness, contrast and sharpness are unmeasured.
+
+**Example.** Images 01 and 02 share a finding profile. Their coverage values are available, while a same-grade brightness comparison is still unresolved.
+
+| Image | Grade | Measurement kind |
+| --- | --- | --- |
+| 01 | — | Hard-exudate coverage |
+| 01 | — | Hard-exudate mask area |
+| 01 | — | Retinal-field area estimate |
+| 02 | — | Hard-exudate coverage |
+| 02 | — | Hard-exudate mask area |
+| 02 | — | Retinal-field area estimate |
+| 03 | — | Hard-exudate coverage |
+| 03 | — | Hard-exudate mask area |
+| 03 | — | Retinal-field area estimate |
+| 04 | — | Hard-exudate coverage |
+| 04 | — | Hard-exudate mask area |
+| 04 | — | Retinal-field area estimate |
+
+[Query file](sparql/cq13.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT DISTINCT ?image ?grade ?kind WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL { ?image r:hasRecordedGrade ?grade }
+  OPTIONAL {
+    ?image r:hasMeasurement ?m .
+    ?m r:hasQuantityKind ?kind ; r:hasNumericValue ?value .
+  }
+} ORDER BY ?image ?kind
+```
+
+</details>
+
+<a id="cq14"></a>
+
+## CQ14. Which lesions have the same type and similar areas but different distances from the fovea, where its location is available?
+
+The query counts typed lesion regions, image landmarks and numeric region measurements linked to a landmark. A fovea comparison needs lesion type and area, a fovea location in the same coordinate frame, and a distance definition.
+
+**Answer.** The three counts are zero on all four images. No lesion pair can be selected by area and distance to the fovea.
+
+**Example.** Image 03 has an estimated retinal-field area. That number gives neither a lesion centre nor a fovea coordinate.
+
+| Image | Typed regions | Image landmarks | Landmark-relative measurements |
+| --- | --- | --- | --- |
+| 01 | 0 | 0 | 0 |
+| 02 | 0 | 0 | 0 |
+| 03 | 0 | 0 | 0 |
+| 04 | 0 | 0 | 0 |
+
+[Query file](sparql/cq14.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image (COUNT(DISTINCT ?region) AS ?typedRegions)
+              (COUNT(DISTINCT ?landmark) AS ?imageLandmarks)
+              (COUNT(DISTINCT ?distance) AS ?landmarkMeasurements) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL { ?image r:hasLandmarkLocation ?landmark }
+  OPTIONAL {
+    ?region r:regionOf ?image ; r:hasType ?type .
+    OPTIONAL {
+      ?region r:hasMeasurement ?distance .
+      ?distance r:relativeToLandmark ?reference ; r:hasNumericValue ?value .
+    }
+  }
+} GROUP BY ?image ORDER BY ?image
+```
+
+</details>
+
+<a id="cq15"></a>
+
+## CQ15. Which descriptive labels cannot be assigned because the required measurements or rules are missing?
+
+This prerequisite check counts lesion-level measurements on the four images, landmark-relative measurements, and recorded rule conditions. The ontology does not enumerate a complete vocabulary of candidate descriptive labels.
+
+**Answer.** Two examples are unsupported: “large lesion” needs an individual lesion area and a size threshold; “near the fovea” needs a lesion-to-fovea distance and a proximity threshold. The files have none of the three checked record types.
+
+**Example.** The 1% threshold in CQ7 is a filter on total image-level coverage. It supplies no rule for labelling a single lesion as large.
+
+| Record type | Count |
+| --- | --- |
+| landmark-relative measurement | 0 |
+| lesion measurement | 0 |
+| rule condition | 0 |
+
+[Query file](sparql/cq15.rq)
+
+<details>
+<summary>SPARQL</summary>
+
+```sparql
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?item (COUNT(DISTINCT ?record) AS ?records) WHERE {
+  VALUES ?item { "lesion measurement" "landmark-relative measurement" "rule condition" }
+  OPTIONAL {
+    { ?region r:regionOf ?image ; r:hasMeasurement ?record .
+      VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+      BIND("lesion measurement" AS ?item) }
+    UNION
+    { ?record r:relativeToLandmark ?landmark .
+      BIND("landmark-relative measurement" AS ?item) }
+    UNION
+    { ?rule r:hasCondition ?record . BIND("rule condition" AS ?item) }
+  }
+} GROUP BY ?item ORDER BY ?item
+```
+
+</details>
+
+## Assessment links and consistency
+
+Each of the 16 IDRiD assessments had exactly one explicit `assessesImage`, `forFindingType` and `hasStatus` value. For example, `iDRiD_01_MA_Assessment` links to `iDRiD_01`, `Microaneurysm` and `Present`. The [link-count query](assessment-links.rq) returned 16 rows, each with counts of 1, 1 and 1.
+
+HermiT 1.4.3.456 found both exports consistent, with 341 axioms, 221 logical axioms and zero unsatisfiable named classes. Adding `Absent` to image 04’s `Unknown` soft-exudate assessment in a temporary copy produced an inconsistency. The saved assessment has one status. The four synthetic `Demo_` individuals belong to the earlier status tests and are outside the image sample.
+
+## Measurement behind CQ7
+
+The [Python script](../scripts/measure_hard_exudates.py) counted pixels with index 1 in each hard-exudate expert mask. To estimate the visible retinal field, it kept pixels with red intensity above 20 in the matching 4,288 × 2,848 photograph, retained the largest 8-connected component, and filled its enclosed holes. The field outlines were checked against the photographs. All marked hard-exudate pixels fell inside the estimated fields.
+
+| Image | Hard-exudate pixels | Estimated retinal-field pixels | Coverage |
+| --- | ---: | ---: | ---: |
+| 01 | 113,286 | 8,472,370 | 1.337123% |
+| 02 | 135,394 | 8,436,327 | 1.604893% |
+| 03 | 301,586 | 8,444,496 | 3.571391% |
+| 04 | 5,557 | 9,705,716 | 0.057255% |
+
+Coverage is 100 × marked pixels / estimated retinal-field pixels. Changing the red threshold from 20 to 15 or 25 gave the same two matches at the illustrative 1% cutoff. These are image-level measurements. The cutoff has no clinical interpretation.
+
+[Measurement CSV](hard-exudate-coverage.csv) · [Source photographs and expert masks](https://idrid.grand-challenge.org/Data/)
+
+## Protégé DL queries
+
+| Competency question | DL query | Returned images |
+| --- | --- | --- |
+| CQ1 | [Haemorrhage and hard exudates present](queries/cq1-both-findings.txt) | 01, 02, 03, 04 |
+| CQ4 | [Soft exudates unknown](queries/cq4-unknown-soft-exudates.txt) | 01, 02, 04 |
+| CQ6 | [Haemorrhage present](queries/cq6-haemorrhage.txt) / [Any finding present](queries/cq6-any-finding.txt) | Both returned 01, 02, 03, 04 |
+| CQ7 | [Unknown soft exudates and hard-exudate coverage above 1%](queries/cq7-hard-exudate-coverage.txt) | 01, 02 |
+
+In the CQ7 DL query, the unknown soft-exudate status identifies the shared profile in this sample because the other three findings are Present in all four images. The SPARQL version spells out all four statuses and also shows the below-cutoff image.

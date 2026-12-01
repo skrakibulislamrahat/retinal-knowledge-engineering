@@ -1,0 +1,577 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:y="http://www.yworks.com/xml/graphml">
+  <key id="ng" for="node" yfiles.type="nodegraphics" />
+  <key id="eg" for="edge" yfiles.type="edgegraphics" />
+  <graph id="G" edgedefault="directed">
+    <node id="group0" yfiles.foldertype="group"><data key="ng"><y:ProxyAutoBoundsNode><y:Realizers active="0"><y:GroupNode><y:Geometry x="20" y="60" width="460" height="420" /><y:Fill color="#F7F9FB" transparent="false" /><y:BorderStyle color="#A0AFBA" type="line" width="1" /><y:NodeLabel fontFamily="Arial" fontSize="18" fontStyle="bold" textColor="#40566A" alignment="center" modelName="internal" modelPosition="t">1. Image and annotations</y:NodeLabel><y:Shape type="roundrectangle" /><y:State closed="false" closedHeight="60" closedWidth="300" innerGraphDisplayEnabled="false" /><y:Insets bottom="20" bottomF="20.0" left="20" leftF="20.0" right="20" rightF="20.0" top="50" topF="50.0" /><y:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0" /></y:GroupNode></y:Realizers></y:ProxyAutoBoundsNode></data><graph id="group0:" edgedefault="directed"><node id="n0">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="44.0" y="137.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Annotation</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n4">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="274.0" y="137.0" width="182" height="46" />
+          <y:Fill color="#E4D8FA" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Finding Type</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n2">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="44.0" y="277.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Lesion Region</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n1">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="274.0" y="277.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Retinal Image</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n3">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="44.0" y="397.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Annotation Coverage</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    </graph></node><node id="group1" yfiles.foldertype="group"><data key="ng"><y:ProxyAutoBoundsNode><y:Realizers active="0"><y:GroupNode><y:Geometry x="550" y="60" width="460" height="240" /><y:Fill color="#F7F9FB" transparent="false" /><y:BorderStyle color="#A0AFBA" type="line" width="1" /><y:NodeLabel fontFamily="Arial" fontSize="18" fontStyle="bold" textColor="#40566A" alignment="center" modelName="internal" modelPosition="t">2. Assess findings</y:NodeLabel><y:Shape type="roundrectangle" /><y:State closed="false" closedHeight="60" closedWidth="300" innerGraphDisplayEnabled="false" /><y:Insets bottom="20" bottomF="20.0" left="20" leftF="20.0" right="20" rightF="20.0" top="50" topF="50.0" /><y:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0" /></y:GroupNode></y:Realizers></y:ProxyAutoBoundsNode></data><graph id="group1:" edgedefault="directed"><node id="n5">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="579.0" y="137.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Finding Assessment</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n6">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="799.0" y="217.0" width="182" height="46" />
+          <y:Fill color="#E4D8FA" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Presence Status</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    </graph></node><node id="group2" yfiles.foldertype="group"><data key="ng"><y:ProxyAutoBoundsNode><y:Realizers active="0"><y:GroupNode><y:Geometry x="550" y="360" width="460" height="330" /><y:Fill color="#F7F9FB" transparent="false" /><y:BorderStyle color="#A0AFBA" type="line" width="1" /><y:NodeLabel fontFamily="Arial" fontSize="18" fontStyle="bold" textColor="#40566A" alignment="center" modelName="internal" modelPosition="t">3. Measure features</y:NodeLabel><y:Shape type="roundrectangle" /><y:State closed="false" closedHeight="60" closedWidth="300" innerGraphDisplayEnabled="false" /><y:Insets bottom="20" bottomF="20.0" left="20" leftF="20.0" right="20" rightF="20.0" top="50" topF="50.0" /><y:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0" /></y:GroupNode></y:Realizers></y:ProxyAutoBoundsNode></data><graph id="group2:" edgedefault="directed"><node id="n8">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="579.0" y="447.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Measurement</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n9">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="799.0" y="417.0" width="182" height="46" />
+          <y:Fill color="#E4D8FA" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Quantity Kind</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n10">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="799.0" y="507.0" width="182" height="46" />
+          <y:Fill color="#FFF1AE" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">xsd:decimal</y:NodeLabel>
+          <y:Shape type="ellipse" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n11">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="799.0" y="597.0" width="182" height="46" />
+          <y:Fill color="#E4D8FA" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Measurement Unit</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    </graph></node><node id="group3" yfiles.foldertype="group"><data key="ng"><y:ProxyAutoBoundsNode><y:Realizers active="0"><y:GroupNode><y:Geometry x="1080" y="60" width="460" height="420" /><y:Fill color="#F7F9FB" transparent="false" /><y:BorderStyle color="#A0AFBA" type="line" width="1" /><y:NodeLabel fontFamily="Arial" fontSize="18" fontStyle="bold" textColor="#40566A" alignment="center" modelName="internal" modelPosition="t">4. Define comparison groups</y:NodeLabel><y:Shape type="roundrectangle" /><y:State closed="false" closedHeight="60" closedWidth="300" innerGraphDisplayEnabled="false" /><y:Insets bottom="20" bottomF="20.0" left="20" leftF="20.0" right="20" rightF="20.0" top="50" topF="50.0" /><y:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0" /></y:GroupNode></y:Realizers></y:ProxyAutoBoundsNode></data><graph id="group3:" edgedefault="directed"><node id="n21">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1109.0" y="137.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Comparison Group</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n7">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1329.0" y="257.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Comparison Rule</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n22">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1109.0" y="397.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Dataset Split</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n23">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1329.0" y="397.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Selection Condition</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    </graph></node><node id="group4" yfiles.foldertype="group"><data key="ng"><y:ProxyAutoBoundsNode><y:Realizers active="0"><y:GroupNode><y:Geometry x="20" y="550" width="460" height="300" /><y:Fill color="#F7F9FB" transparent="false" /><y:BorderStyle color="#A0AFBA" type="line" width="1" /><y:NodeLabel fontFamily="Arial" fontSize="18" fontStyle="bold" textColor="#40566A" alignment="center" modelName="internal" modelPosition="t">Grade and location</y:NodeLabel><y:Shape type="roundrectangle" /><y:State closed="false" closedHeight="60" closedWidth="300" innerGraphDisplayEnabled="false" /><y:Insets bottom="20" bottomF="20.0" left="20" leftF="20.0" right="20" rightF="20.0" top="50" topF="50.0" /><y:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0" /></y:GroupNode></y:Realizers></y:ProxyAutoBoundsNode></data><graph id="group4:" edgedefault="directed"><node id="n12">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="44.0" y="627.0" width="182" height="46" />
+          <y:Fill color="#E4D8FA" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Disease Grade</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n13">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="274.0" y="627.0" width="182" height="46" />
+          <y:Fill color="#E4D8FA" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Grading Scheme</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n14">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="274.0" y="767.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Landmark Location</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n15">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="44.0" y="767.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Coordinate Frame</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    </graph></node><node id="group5" yfiles.foldertype="group"><data key="ng"><y:ProxyAutoBoundsNode><y:Realizers active="0"><y:GroupNode><y:Geometry x="1080" y="550" width="460" height="390" /><y:Fill color="#F7F9FB" transparent="false" /><y:BorderStyle color="#A0AFBA" type="line" width="1" /><y:NodeLabel fontFamily="Arial" fontSize="18" fontStyle="bold" textColor="#40566A" alignment="center" modelName="internal" modelPosition="t">How measurements are produced</y:NodeLabel><y:Shape type="roundrectangle" /><y:State closed="false" closedHeight="60" closedWidth="300" innerGraphDisplayEnabled="false" /><y:Insets bottom="20" bottomF="20.0" left="20" leftF="20.0" right="20" rightF="20.0" top="50" topF="50.0" /><y:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0" /></y:GroupNode></y:Realizers></y:ProxyAutoBoundsNode></data><graph id="group5:" edgedefault="directed"><node id="n16">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1109.0" y="627.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Processing Step</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n18">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1329.0" y="627.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Algorithm</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n17">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1109.0" y="747.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Input Data</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n19">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1329.0" y="747.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Output Data</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="n20">
+      <data key="ng">
+        <y:ShapeNode>
+          <y:Geometry x="1109.0" y="867.0" width="182" height="46" />
+          <y:Fill color="#FFE2BF" transparent="false" />
+          <y:BorderStyle color="#456174" type="line" width="1.0" />
+          <y:NodeLabel fontFamily="Arial" fontSize="15" alignment="center" modelName="internal" modelPosition="c" textColor="#172D40">Parameter</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    </graph></node><edge id="e0_0" source="n0" target="n1">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="226.0" y="230.0" /><y:Point x="274.0" y="230.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">annotates</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e0_1" source="n0" target="n2">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.0" tx="0" ty="-23.0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">marks</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e0_2" source="n2" target="n1">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">regionOf</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e0_3" source="n0" target="n3">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="-91.0" ty="0"><y:Point x="5" y="160" /><y:Point x="5" y="420" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasCoverage</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e0_4" source="n2" target="n4">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="0" ty="23.0"><y:Point x="226.0" y="241.5" /><y:Point x="365" y="241.5" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasType</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e0_5" source="n3" target="n4">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="250.0" y="420" /><y:Point x="250.0" y="160" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">coversFindingType</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1_0" source="n0" target="n5">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="0" ty="-23.0"><y:Point x="226.0" y="137.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">supports</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1_1" source="n5" target="n1">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="91.0" ty="0"><y:Point x="579.0" y="300" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">assessesImage</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1_2" source="n5" target="n4">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="91.0" ty="0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">forFindingType</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1_3" source="n5" target="n6">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="761.0" y="240" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasStatus</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1_4" source="n5" target="n7">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.0" tx="0" ty="23.0"><y:Point x="670" y="303.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">determinedBy</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2_0" source="n1" target="n8">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="456.0" y="470" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasMeasurement</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2_1" source="n2" target="n8">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="0" ty="23.0"><y:Point x="5" y="300" /><y:Point x="5" y="493.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasMeasurement</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2_2" source="n8" target="n9">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="761.0" y="440" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasQuantityKind</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2_3" source="n8" target="n10">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="761.0" y="530" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasNumericValue</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2_4" source="n8" target="n11">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="780.0" y="470" /><y:Point x="780.0" y="620" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasUnit</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3_0" source="n1" target="n12">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="91.0" ty="0"><y:Point x="274.0" y="475.0" /><y:Point x="226.0" y="475.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasRecordedGrade</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3_1" source="n12" target="n13">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">inGradingScheme</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3_2" source="n1" target="n14">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.0" tx="91.0" ty="0"><y:Point x="500" y="323.0" /><y:Point x="500" y="790" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasLandmarkLocation</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3_3" source="n14" target="n15">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="91.0" ty="0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">inCoordinateFrame</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3_4" source="n8" target="n14">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="91.0" ty="0"><y:Point x="579.0" y="710" /><y:Point x="456.0" y="710" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">relativeToLandmark</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3_5" source="n1" target="n15">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="-23.0" tx="0" ty="23.0"><y:Point x="520" y="277.0" /><y:Point x="520" y="813.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">usesCoordinateFrame</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4_0" source="n16" target="n17">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.0" tx="0" ty="-23.0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">usesInput</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4_1" source="n16" target="n18">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">usesAlgorithm</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4_2" source="n16" target="n19">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="1291.0" y="710.0" /><y:Point x="1329.0" y="710.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">producesOutput</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4_3" source="n16" target="n20">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="-91.0" ty="0"><y:Point x="1050" y="650" /><y:Point x="1050" y="890" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">usesParameter</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4_4" source="n16" target="n8">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.0" tx="0" ty="23.0"><y:Point x="670" y="673.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">produces</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4_5" source="n8" target="n19">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="91.0" ty="0"><y:Point x="1555" y="470" /><y:Point x="1555" y="770" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">representedIn</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5_0" source="n21" target="n1">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="91.0" ty="0"><y:Point x="1109.0" y="300" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasMember</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5_1" source="n21" target="n7">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="91.0" sy="0" tx="-91.0" ty="0"><y:Point x="1291.0" y="280" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">definedBy</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5_2" source="n1" target="n22">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.0" tx="0" ty="-23.0"><y:Point x="365" y="360.0" /><y:Point x="1200" y="360.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">assignedTo</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5_3" source="n7" target="n22">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="91.0" ty="0"><y:Point x="1329.0" y="350.0" /><y:Point x="1291.0" y="350.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">specifiesRequiredSplit</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5_4" source="n7" target="n23">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="0" sy="23.0" tx="0" ty="-23.0" /><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasCondition</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5_5" source="n21" target="n8">
+      <data key="eg">
+        <y:PolyLineEdge>
+          <y:Path sx="-91.0" sy="0" tx="0" ty="23.0"><y:Point x="1030" y="160" /><y:Point x="1030" y="493.0" /></y:Path><y:LineStyle color="#456174" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontSize="11" backgroundColor="#FFFFFF">hasMeasurement</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+</graphml>

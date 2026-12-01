@@ -1,0 +1,13 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+SELECT ?ass (COUNT(DISTINCT ?im) AS ?images)
+            (COUNT(DISTINCT ?f) AS ?findings)
+            (COUNT(DISTINCT ?s) AS ?statuses)
+WHERE {
+  ?ass a r:FindingAssessment .
+  FILTER(REGEX(STR(?ass), "#iDRiD_0[1-4]_.+_Assessment$"))
+  OPTIONAL { ?ass r:assessesImage ?im }
+  OPTIONAL { ?ass r:forFindingType ?f }
+  OPTIONAL { ?ass r:hasStatus ?s }
+}
+GROUP BY ?ass
+ORDER BY ?ass

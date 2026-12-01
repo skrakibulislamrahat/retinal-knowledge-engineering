@@ -1,0 +1,11 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?split ?micro ?haem ?hard ?soft (COUNT(DISTINCT ?image) AS ?images)
+WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  ?ma r:assessesImage ?image ; r:forFindingType r:Microaneurysm ; r:hasStatus ?micro .
+  ?he r:assessesImage ?image ; r:forFindingType r:Haemorrhage ; r:hasStatus ?haem .
+  ?ex r:assessesImage ?image ; r:forFindingType r:HardExudate ; r:hasStatus ?hard .
+  ?se r:assessesImage ?image ; r:forFindingType r:SoftExudate ; r:hasStatus ?soft .
+  OPTIONAL { ?image r:assignedTo ?split }
+} GROUP BY ?split ?micro ?haem ?hard ?soft ORDER BY ?soft

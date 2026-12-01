@@ -1,0 +1,3 @@
+RetinalImage
+and inverse assessesImage some
+    (forFindingType value SoftExudate and hasStatus value Unknown)

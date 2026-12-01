@@ -1,0 +1,15 @@
+PREFIX r: <http://www.semanticweb.org/iraki/ontologies/2026/10/untitled-ontology-5#>
+
+SELECT ?image (COUNT(DISTINCT ?region) AS ?typedRegions)
+              (COUNT(DISTINCT ?landmark) AS ?imageLandmarks)
+              (COUNT(DISTINCT ?distance) AS ?landmarkMeasurements) WHERE {
+  VALUES ?image { r:iDRiD_01 r:iDRiD_02 r:iDRiD_03 r:iDRiD_04 }
+  OPTIONAL { ?image r:hasLandmarkLocation ?landmark }
+  OPTIONAL {
+    ?region r:regionOf ?image ; r:hasType ?type .
+    OPTIONAL {
+      ?region r:hasMeasurement ?distance .
+      ?distance r:relativeToLandmark ?reference ; r:hasNumericValue ?value .
+    }
+  }
+} GROUP BY ?image ORDER BY ?image
